@@ -69,7 +69,7 @@ void Model::addMesh(Mesh* mesh, unsigned int textureId) {
     meshes.push_back({mesh, textureId});
 }
 
-void Model::draw(const Shader& shader) const {
+void Model::draw(Shader& shader) const {
     Matrix4 modelMat = getModelMatrix();
     shader.setMat4("uModelMatrix", modelMat.data());
 
