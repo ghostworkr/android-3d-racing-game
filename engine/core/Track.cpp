@@ -180,7 +180,7 @@ void Track::createBarriers() {
     }
 }
 
-void Track::draw(const Shader& shader) const {
+void Track::draw(Shader& shader) const {
     if (trackMesh) {
         shader.setVec3("uObjectColor", 0.4f, 0.4f, 0.4f);
         trackMesh->draw();
