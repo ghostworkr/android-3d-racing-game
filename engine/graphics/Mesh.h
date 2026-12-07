@@ -38,7 +38,7 @@ public:
     ~Model();
 
     void addMesh(Mesh* mesh, unsigned int textureId = 0);
-    void draw(const class Shader& shader) const;
+    void draw(class Shader& shader) const;
     void destroy();
 
     void setPosition(const Vector3& pos) { position = pos; }
