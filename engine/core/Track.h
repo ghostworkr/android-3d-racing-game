@@ -29,7 +29,7 @@ public:
     void addSegment(const TrackSegment& segment);
     void buildMesh();
 
-    void draw(const class Shader& shader) const;
+    void draw(class Shader& shader) const;
     void destroy();
 
     bool checkCollision(const Vector3& position, float radius) const;
