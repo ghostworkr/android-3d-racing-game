@@ -43,7 +43,7 @@ bool Engine::initialize(AAssetManager* assetMgr) {
     // Create a simple car model using cube mesh
     carMesh = renderer.createCubeMesh(2.0f);
     carModel.addMesh(carMesh);
-    carModel.setScale(1.0f, 0.5f, 2.0f);
+    carModel.setScale(Vector3(1.0f, 0.5f, 2.0f));
 
     // Try to load a glTF car model
     ModelData carData = AssetLoader::loadModel("models/cars/car1.glb");
